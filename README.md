@@ -4,7 +4,7 @@ A full-stack agentic web application powered by *LangGraph, **FastAPI, **Groq LL
 
 ## Live Demo
 
-- *Frontend (Live App):* [Open BistroAI]https://restaurant-ai-agent-one.vercel.app
+- *Frontend (Live App):* [Open BistroAI](https://restaurant-ai-agent-one.vercel.app)
 - *Backend API (Render):* https://bistro-ai-backend-codb.onrender.com
 - *API Docs (Swagger UI):* [Explore /docs](https://bistro-ai-backend-codb.onrender.com/docs)
 
