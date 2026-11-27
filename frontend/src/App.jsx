@@ -152,7 +152,7 @@ export default function App() {
 
   const fetchState = async () => {
     try {
-      const res = await fetch(API_BASE + "/state");
+      const res = await fetch(API_BASE + "/reset", { method: "POST" });
       if (!res.ok) throw new Error("Failed to fetch state");
       const data = await res.json();
       setMenu(data.menu || {});
